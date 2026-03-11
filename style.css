@@ -1,0 +1,58 @@
+/* Responsive tweaks */
+@media (max-width: 992px) {
+  #hero h1 {
+    font-size: 2.2rem;
+  }
+  #hero h2 {
+    font-size: 1.5rem;
+  }
+  #hero p {
+    font-size: 1rem;
+  }
+  #hero img {
+    max-width: 200px;
+    margin-top: 30px;
+  }
+  
+}
+
+@media (max-width: 768px) {
+  #skills h2 {
+    font-size: 2rem;
+  }
+  #skills h5 {
+    font-size: 1.1rem;
+  }
+  #skills .progress {
+    height: 20px;
+  }
+   #projects h2 {
+    font-size: 2rem;
+  }
+  #projects h3 {
+    font-size: 1.5rem;
+  }
+  #projects p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Button hover effect */
+#hero .btn-primary:hover {
+  background-color: #d62828;
+}
+
+#hero .btn-outline-secondary:hover {
+  background-color: #8D99AE;
+  color: #EDF2F4;
+}
+
+#projects .card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+
+#skills .progress-bar {
+  transition: width 1s ease-in-out;
+}
+
